@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Auto Image Slider</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 40px;
+      background-color: #f2f2f2;
+    }
+
+    .slider-box {
+      width: 300px;
+      height: 200px;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      position: relative;
+    }
+
+    .slides {
+      display: flex;
+      width: cover;
+      animation: slide 9s infinite;
+    }
+
+    .slide {
+      width: cover;
+      flex-shrink: 0;
+    }
+
+    .slide img {
+      width:cover ;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    @keyframes slide {
+      0% { transform: translateX(0%); }
+      33% { transform: translateX(0%); }
+      36% { transform: translateX(-100%); }
+      66% { transform: translateX(-100%); }
+      69% { transform: translateX(-200%); }
+      99% { transform: translateX(-200%); }
+      100% { transform: translateX(0%); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="slider-box">
+    <div class="slides">
+      <div class="slide">
+        <img src="cooking.jpg" alt="Offer 1">
+      </div>
+      <div class="slide">
+        <img src="body.jpg" alt="Offer 2">
+      </div>
+      <div class="slide">
+        <img src="offer.jpg" alt="Offer 3">
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

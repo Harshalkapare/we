@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      background-image: url('oil.jpg');
+      background-size:cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      opacity:0;
+      transform: scale(5.0) translateY(-50px);
+      animation: openMotion 1.5s ease-out forwards;
+      background-color: rgb(245, 238, 142);
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    @keyframes openMotion {
+      to {
+        opacity: 1;
+        transform: scale(2)  translateY(0);
+      }
+    }
+    a{
+      position: absolute;
+      top: 400px;
+      left: 550px;
+      background-color: hsl(200, 43%, 99%);
+      color: rgb(16, 16, 16);
+      padding: 12px 50px;
+      text-decoration: none;
+      font-size: 25px;
+      font-size:xx-large;
+      border-radius: 8px;
+      transition: background-color 0.3s;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to My Page</h1>
+  <a href="firstpagee.html" class="button-link">OPEN</a>
+
+</body>
+</html>
